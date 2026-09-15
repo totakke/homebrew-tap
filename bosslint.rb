@@ -12,10 +12,10 @@ class Bosslint < Formula
       sha256 "7e523a9ea86ef9e43c0cafe52826ac264548629233efa4d372b10f67a056f433"
     end
   else
-    if Hardware::CPU.arm?
-      url "https://github.com/totakke/bosslint/releases/download/v#{version}/bosslint_macos_aarch64"
-      sha256 "3488122810a3a822a440e4fd229c23c277fd7caf7bedbaeaa991c653c179babd"
-    end
+    depends_on arch: :arm64
+
+    url "https://github.com/totakke/bosslint/releases/download/v#{version}/bosslint_macos_aarch64"
+    sha256 "3488122810a3a822a440e4fd229c23c277fd7caf7bedbaeaa991c653c179babd"
   end
 
   def install
