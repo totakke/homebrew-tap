@@ -1,21 +1,21 @@
 class Bosslint < Formula
-  desc "One command to run multiple linters under Git version control"
+  desc "Run all your linters on Git-changed files with one command"
   homepage "https://github.com/totakke/bosslint"
-  version "0.10.159"
+  version "0.11.192"
 
   if OS.linux?
     if Hardware::CPU.arm?
       url "https://github.com/totakke/bosslint/releases/download/v#{version}/bosslint_linux_aarch64"
-      sha256 "67a4d697b61692fb319222f544549a61d35cc61e8fd5ebd9119433906a8ebe5e"
+      sha256 "41c9edce6d2f6739ca1748afb086d7be5fbce0e6f01f967783de3b801b87ccfc"
     else
       url "https://github.com/totakke/bosslint/releases/download/v#{version}/bosslint_linux_amd64"
-      sha256 "7e523a9ea86ef9e43c0cafe52826ac264548629233efa4d372b10f67a056f433"
+      sha256 "93c88ff269ca33257bd561a4a11c780cfaef880e9ba8aa63037e7635f00e362a"
     end
   else
     depends_on arch: :arm64
 
     url "https://github.com/totakke/bosslint/releases/download/v#{version}/bosslint_macos_aarch64"
-    sha256 "3488122810a3a822a440e4fd229c23c277fd7caf7bedbaeaa991c653c179babd"
+    sha256 "d66eace55762b93effbbba8d90c775a2778acd7c8521d5136ff149c29668c6a4"
   end
 
   def install
